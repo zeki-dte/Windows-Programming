@@ -1,0 +1,15 @@
+/home/zeki/Class/WP/Ch4/EH07/bin/Debug/net8.0/EH07
+/home/zeki/Class/WP/Ch4/EH07/bin/Debug/net8.0/EH07.deps.json
+/home/zeki/Class/WP/Ch4/EH07/bin/Debug/net8.0/EH07.runtimeconfig.json
+/home/zeki/Class/WP/Ch4/EH07/bin/Debug/net8.0/EH07.dll
+/home/zeki/Class/WP/Ch4/EH07/bin/Debug/net8.0/EH07.pdb
+/home/zeki/Class/WP/Ch4/EH07/obj/Debug/net8.0/EH07.GeneratedMSBuildEditorConfig.editorconfig
+/home/zeki/Class/WP/Ch4/EH07/obj/Debug/net8.0/EH07.AssemblyInfoInputs.cache
+/home/zeki/Class/WP/Ch4/EH07/obj/Debug/net8.0/EH07.AssemblyInfo.cs
+/home/zeki/Class/WP/Ch4/EH07/obj/Debug/net8.0/EH07.csproj.CoreCompileInputs.cache
+/home/zeki/Class/WP/Ch4/EH07/obj/Debug/net8.0/EH07.sourcelink.json
+/home/zeki/Class/WP/Ch4/EH07/obj/Debug/net8.0/EH07.dll
+/home/zeki/Class/WP/Ch4/EH07/obj/Debug/net8.0/refint/EH07.dll
+/home/zeki/Class/WP/Ch4/EH07/obj/Debug/net8.0/EH07.pdb
+/home/zeki/Class/WP/Ch4/EH07/obj/Debug/net8.0/EH07.genruntimeconfig.cache
+/home/zeki/Class/WP/Ch4/EH07/obj/Debug/net8.0/ref/EH07.dll

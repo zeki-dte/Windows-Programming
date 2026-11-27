@@ -1,0 +1,15 @@
+/home/zeki/Class/WP/Ch4/EH06/bin/Debug/net8.0/EH06
+/home/zeki/Class/WP/Ch4/EH06/bin/Debug/net8.0/EH06.deps.json
+/home/zeki/Class/WP/Ch4/EH06/bin/Debug/net8.0/EH06.runtimeconfig.json
+/home/zeki/Class/WP/Ch4/EH06/bin/Debug/net8.0/EH06.dll
+/home/zeki/Class/WP/Ch4/EH06/bin/Debug/net8.0/EH06.pdb
+/home/zeki/Class/WP/Ch4/EH06/obj/Debug/net8.0/EH06.GeneratedMSBuildEditorConfig.editorconfig
+/home/zeki/Class/WP/Ch4/EH06/obj/Debug/net8.0/EH06.AssemblyInfoInputs.cache
+/home/zeki/Class/WP/Ch4/EH06/obj/Debug/net8.0/EH06.AssemblyInfo.cs
+/home/zeki/Class/WP/Ch4/EH06/obj/Debug/net8.0/EH06.csproj.CoreCompileInputs.cache
+/home/zeki/Class/WP/Ch4/EH06/obj/Debug/net8.0/EH06.sourcelink.json
+/home/zeki/Class/WP/Ch4/EH06/obj/Debug/net8.0/EH06.dll
+/home/zeki/Class/WP/Ch4/EH06/obj/Debug/net8.0/refint/EH06.dll
+/home/zeki/Class/WP/Ch4/EH06/obj/Debug/net8.0/EH06.pdb
+/home/zeki/Class/WP/Ch4/EH06/obj/Debug/net8.0/EH06.genruntimeconfig.cache
+/home/zeki/Class/WP/Ch4/EH06/obj/Debug/net8.0/ref/EH06.dll

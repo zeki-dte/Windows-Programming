@@ -1,0 +1,15 @@
+/home/zeki/Class/WP/Ch4/Exception04/bin/Debug/net8.0/Exception04
+/home/zeki/Class/WP/Ch4/Exception04/bin/Debug/net8.0/Exception04.deps.json
+/home/zeki/Class/WP/Ch4/Exception04/bin/Debug/net8.0/Exception04.runtimeconfig.json
+/home/zeki/Class/WP/Ch4/Exception04/bin/Debug/net8.0/Exception04.dll
+/home/zeki/Class/WP/Ch4/Exception04/bin/Debug/net8.0/Exception04.pdb
+/home/zeki/Class/WP/Ch4/Exception04/obj/Debug/net8.0/Exception04.GeneratedMSBuildEditorConfig.editorconfig
+/home/zeki/Class/WP/Ch4/Exception04/obj/Debug/net8.0/Exception04.AssemblyInfoInputs.cache
+/home/zeki/Class/WP/Ch4/Exception04/obj/Debug/net8.0/Exception04.AssemblyInfo.cs
+/home/zeki/Class/WP/Ch4/Exception04/obj/Debug/net8.0/Exception04.csproj.CoreCompileInputs.cache
+/home/zeki/Class/WP/Ch4/Exception04/obj/Debug/net8.0/Exception04.sourcelink.json
+/home/zeki/Class/WP/Ch4/Exception04/obj/Debug/net8.0/Exception04.dll
+/home/zeki/Class/WP/Ch4/Exception04/obj/Debug/net8.0/refint/Exception04.dll
+/home/zeki/Class/WP/Ch4/Exception04/obj/Debug/net8.0/Exception04.pdb
+/home/zeki/Class/WP/Ch4/Exception04/obj/Debug/net8.0/Exception04.genruntimeconfig.cache
+/home/zeki/Class/WP/Ch4/Exception04/obj/Debug/net8.0/ref/Exception04.dll
